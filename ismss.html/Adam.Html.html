@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>شاشة التحكم</title>
+<style>
+body{margin:0;font-family:'Tahoma';background:#f4f6f9}
+.header{background:#8e44ad;color:#fff;padding:15px 30px}
+.container{padding:30px}
+.tabs{display:flex;gap:10px;margin-bottom:20px}
+.tab{padding:10px 20px;background:#fff;border-radius:8px;cursor:pointer;border:1px solid #ddd}
+.tab.active{background:#8e44ad;color:#fff}
+.box{background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+table{width:100%;border-collapse:collapse;margin-top:15px}
+table th,table td{padding:10px;border-bottom:1px solid #eee;text-align:right}
+.btn{background:#27ae60;color:#fff;padding:8px 15px;border:none;border-radius:5px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="header">
+  <h2>شاشة التحكم</h2>
+  <a href="dashboard.html" style="color:#fff">الرجوع</a>
+</div>
+<div class="container">
+  <div class="tabs">
+    <div class="tab active">المنتجات</div>
+    <div class="tab">المستخدمين</div>
+    <div class="tab">التقارير</div>
+  </div>
+  <div class="box">
+    <button class="btn">+ إضافة منتج</button>
+    <table>
+      <tr><th>اسم المنتج</th><th>السعر</th><th>الكمية</th><th>إجراء</th></tr>
+      <tr><td>لبن</td><td>10 جنيه</td><td>50</td><td><button class="btn">تعديل</button></td></tr>
+      <tr><td>خبز</td><td>5 جنيه</td><td>100</td><td><button class="btn">تعديل</button></td></tr>
+    </table>
+  </div>
+</div>
+</body>
+</html>
